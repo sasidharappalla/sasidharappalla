@@ -6,7 +6,7 @@
 
 Building reliable backend systems, event-driven platforms, and data-intensive applications.
 
-MS Computer Science @ NC State University
+Master of Computer Science, NC State University (May 2026)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sasidhar-appalla/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pappall@ncsu.edu)
@@ -19,7 +19,7 @@ MS Computer Science @ NC State University
 
 I build backend and data platforms with a focus on distributed systems, cloud infrastructure, event-driven workflows, and applied GenAI. My work spans API design, messaging and streaming, storage, observability, deployment automation, and evaluation tooling.
 
-My background includes clinical-data pipelines that processed **100K+ records per day**. I am currently pursuing an MS in Computer Science at NC State and exploring software engineering and data engineering opportunities where reliability and clear system design matter.
+My background includes clinical-data pipelines that processed **100K+ records per day**. I completed my Master of Computer Science at NC State in May 2026 and am looking for software engineering and data engineering roles where reliability and clear system design matter.
 
 ## Selected Engineering Work
 
