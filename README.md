@@ -23,6 +23,16 @@ My background includes clinical-data pipelines that processed **100K+ records pe
 
 ## Selected Engineering Work
 
+### [AtlasStore](https://github.com/sasidharappalla/atlasstore) · Self-Healing Distributed Object Store
+
+`Go` `PostgreSQL` `Docker` `Prometheus`
+
+Splits objects into 4 MB chunks and keeps three copies of each on different storage nodes. A write succeeds only after at least two copies are synced to disk, new versions appear in one atomic step, and a background worker rebuilds copies lost to a dead node or damaged on disk. The end-to-end tests start the real services, then kill nodes, drop connections mid-upload, and corrupt files.
+
+**Inspect:** [architecture and trade-offs](https://github.com/sasidharappalla/atlasstore/blob/master/docs/architecture.md) · [API](https://github.com/sasidharappalla/atlasstore/blob/master/docs/api.md) · [self-healing test](https://github.com/sasidharappalla/atlasstore/blob/master/tests/integration/repair_test.go) · [CI](https://github.com/sasidharappalla/atlasstore/blob/master/.github/workflows/ci.yml)
+
+**Measured results:** full repair 25–50 s after killing one of four nodes, and 65 MB peak gateway memory while uploading and downloading a 1 GB object, on one laptop.
+
 ### [LabFlow](https://github.com/sasidharappalla/labflow) · Event-Driven Research Platform
 
 `TypeScript` `Kafka` `PostgreSQL` `Redis` `Airflow` `Prometheus`
