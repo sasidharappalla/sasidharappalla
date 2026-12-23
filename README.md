@@ -47,11 +47,11 @@ A full-stack social platform with 39 API operations across 12 FastAPI routers, p
 
 **Inspect:** [API composition](https://github.com/sasidharappalla/auranet/blob/main/backend/app/main.py) · [tests](https://github.com/sasidharappalla/auranet/tree/main/backend/tests) · [CI](https://github.com/sasidharappalla/auranet/blob/main/.github/workflows/ci.yml) · [container stack](https://github.com/sasidharappalla/auranet/blob/main/docker-compose.yml) · [load scenario](https://github.com/sasidharappalla/auranet/blob/main/benchmarks/load.js)
 
-**Reported project results:** sub-200 ms p95 API latency, 1,000+ concurrent users, and 99%+ uptime.
+**Measured results:** 16 ms p95 latency with 1,000 concurrent users on 10,000 posts and 226,000 votes, down from 12.0 s before fixing the bottlenecks the load test found.
 
 ## Additional Work
 
-- **[S3Lite](https://github.com/sasidharappalla/s3lite)** · Personal object-storage project implementing bucket and object operations, API-key authentication, HMAC presigned URLs, SHA-256 integrity checks, PostgreSQL metadata, and MinIO persistence. **Reported result:** 1,000+ concurrent operations. [API](https://github.com/sasidharappalla/s3lite/blob/main/app/main.py) · [tests](https://github.com/sasidharappalla/s3lite/tree/main/tests) · [CI](https://github.com/sasidharappalla/s3lite/blob/main/.github/workflows/ci.yml) · [load scenario](https://github.com/sasidharappalla/s3lite/blob/main/benchmarks/load.js)
+- **[S3Lite](https://github.com/sasidharappalla/s3lite)** · Personal object-storage project implementing bucket and object operations, API-key authentication, HMAC presigned URLs, SHA-256 integrity checks, PostgreSQL metadata, and MinIO persistence. **Measured result:** 1,000 concurrent clients, 44,731 requests, 0 failures. [API](https://github.com/sasidharappalla/s3lite/blob/main/app/main.py) · [tests](https://github.com/sasidharappalla/s3lite/tree/main/tests) · [CI](https://github.com/sasidharappalla/s3lite/blob/main/.github/workflows/ci.yml) · [load scenario](https://github.com/sasidharappalla/s3lite/blob/main/benchmarks/load.js)
 
 - **[BurnOut Wellness App](https://github.com/sasidharappalla/BurnOut_FitnessApp)** · Team project built with Flask and MongoDB for activity logging, calorie tracking, goals, and social accountability. **Project-reported outcomes:** 50+ beta users, 80% weekly retention, and a 45% engagement increase.
 
