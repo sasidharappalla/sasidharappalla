@@ -41,6 +41,8 @@ Processes research experiment events through three services with idempotent cons
 
 **Inspect:** [architecture](https://github.com/sasidharappalla/labflow/blob/main/docs/architecture.md) · [API](https://github.com/sasidharappalla/labflow/blob/main/docs/api.md) · [nine design decisions](https://github.com/sasidharappalla/labflow/blob/main/docs/decisions.md) · [tests and CI](https://github.com/sasidharappalla/labflow/blob/main/.github/workflows/ci.yml)
 
+**Measured results:** with Kafka stopped for 10 s and the processor killed mid-run, all 4,000 events were counted exactly once and none were delivered twice. A normal run processed 710 events/s, on one laptop. [Load test](https://github.com/sasidharappalla/labflow/blob/main/scripts/load-test.ts)
+
 ### [DocuQuery](https://github.com/sasidharappalla/rag-qa-system) · RAG Platform Deployment
 
 `Python` `FastAPI` `ChromaDB` `Docker` `Terraform` `Kubernetes` `Helm`
@@ -48,6 +50,8 @@ Processes research experiment events through three services with idempotent cons
 Combines PDF ingestion, retrieval, pluggable LLM providers, evaluation, and Prometheus instrumentation with a repeatable platform layer. The repository includes a non-root container, Terraform for Azure AKS, a Helm chart, GitLab CI validation, Kubernetes probes and resource controls, structured logging, and a deterministic demo mode that does not require a paid model key.
 
 **Inspect:** [implementation notes](https://github.com/sasidharappalla/rag-qa-system/blob/main/IMPLEMENTATION.md) · [Terraform](https://github.com/sasidharappalla/rag-qa-system/tree/main/infra) · [Helm chart](https://github.com/sasidharappalla/rag-qa-system/tree/main/helm/docuquery) · [CI pipeline](https://github.com/sasidharappalla/rag-qa-system/blob/main/.gitlab-ci.yml) · [tests](https://github.com/sasidharappalla/rag-qa-system/tree/main/tests)
+
+**Measured results:** hybrid search (BM25 and vectors) reaches nDCG@10 of 0.687 on the public BEIR SciFact benchmark, against 0.645 for vector search alone, at 8 ms median latency. [Raw results](https://github.com/sasidharappalla/rag-qa-system/blob/main/eval/scifact_results.json)
 
 ### [AuraNet](https://github.com/sasidharappalla/auranet) · Distributed Social Platform
 
